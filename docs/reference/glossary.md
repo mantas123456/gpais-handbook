@@ -1,0 +1,28 @@
+---
+status: draft
+last_checked: 2026-12-11
+---
+
+# Glossary: Lithuanian – English
+
+| Lithuanian | English | See |
+|---|---|---|
+| GPAIS (Vieninga gaminių, pakuočių ir atliekų apskaitos informacinė sistema) | Unified product, packaging and waste accounting information system | [F2](../foundations/f2-who-is-who.md) |
+| Gamintojų ir importuotojų sąvadas | Register of Producers and Importers | [W1](../workflow/w1-register.md) |
+| Gamintojas / importuotojas | Producer / importer | [G1](../start-here/g1-do-i-report.md) |
+| Prekinis vienetas | Product (sales) unit | [F1](../foundations/f1-terms.md) |
+| Prekinių vienetų sąrašas | Product-unit list | [W2](../workflow/w2-product-list.md) |
+| Pakuotė | Packaging; a packaging line of a unit | [W2](../workflow/w2-product-list.md) |
+| Kategorija (pirminė, antrinė, tretinė) | Category (primary, secondary, tertiary) | [F1](../foundations/f1-terms.md) |
+| Rūšis | Packaging type (material and use) | [F1](../foundations/f1-terms.md) |
+| Vienkartinė / daugkartinė | Single-use / reusable | [F1](../foundations/f1-terms.md) |
+| Užstatinė | Deposit (packaging) | [G1](../start-here/g1-do-i-report.md) |
+| Perdirbama | Recyclable | [F1](../foundations/f1-terms.md) |
+| Svoris | Weight | [F1](../foundations/f1-terms.md) |
+| Žurnalas | Journal | [W3](../workflow/w3-journal.md) |
+| Suvestinė | (Quarterly) summary | [W4](../workflow/w4-quarterly-summary.md) |
+| Metinė ataskaita | Annual report | [W5](../workflow/w5-annual-report.md) |
+| Gamintojų ir importuotojų organizacija | Producer responsibility organisation | [F2](../foundations/f2-who-is-who.md) |
+| Mokestis už aplinkos teršimą | Environmental pollution tax | [W5](../workflow/w5-annual-report.md) |
+| Aplinkos apsaugos agentūra (AAA) | Environmental Protection Agency | [F2](../foundations/f2-who-is-who.md) |
+| Aplinkos apsaugos departamentas (AAD) | Environmental Protection Department | [F2](../foundations/f2-who-is-who.md) |

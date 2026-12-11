@@ -1,0 +1,104 @@
+# Regulatory facts the handbook relies on. scripts/check_regulations.py warns when
+# last_checked is older than 90 days and fails at 180. Update the date only after
+# re-reading the source. `status: to-verify` marks a fact read in a secondary or
+# draft source that still needs the consolidated legal text; pages say so.
+
+# --- System and register ---
+- id: gpais-system
+  fact: GPAIS (Vieninga gaminių, pakuočių ir atliekų apskaitos informacinė sistema) is the national information system for product, packaging and waste accounting; the Environmental Protection Agency (Aplinkos apsaugos agentūra, AAA) runs it
+  source: https://lrv.lt/media/viesa/saugykla/2024/6/D5inOlVKmZ0.pdf
+  last_checked: 2026-12-11
+- id: register-in-gpais
+  fact: Producers and importers register in the Register of Producers and Importers (Gamintojų ir importuotojų sąvadas), keep product and packaging records and submit reports; since 2 January 2018 registration is done in GPAIS and the register is public at gpais.eu
+  source: https://aaa.lrv.lt/en/extended-producer-responsibility/
+  last_checked: 2026-12-11
+- id: register-before-market
+  fact: Registration must be made at least one working day before packaging is first placed on the Lithuanian market; the application names the product flow, market start date, product types, activities and the way obligations are met (individually, collectively, or by paying the tax)
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 2.1.1.1
+  last_checked: 2026-12-11
+
+# --- Product-unit list ---
+- id: product-list-5-days
+  fact: The packaging product-unit list must be updated no later than 5 working days from the day a unit is supplied to the Lithuanian market or exported; for single-use deposit packaging, no later than 5 working days before it is supplied
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.2
+  last_checked: 2026-12-11
+- id: product-list-fields
+  fact: "Each product unit has a unique code matching the company's accounts, a name, and a 'supplied from' date (no journal entry may be dated earlier); each non-deposit packaging line has the number of sales items in one package, the weight of one package in tonnes to 6 decimal places, a category (primary, secondary or tertiary), a type (single-use or reusable, deposit or non-deposit) and, for single-use packaging, recyclable or not"
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.2
+  values: {weight_decimals_t: 6}
+  last_checked: 2026-12-11
+- id: packaging-codes-2022
+  fact: The packaging type code list changed format on 1 January 2022, so a code must be read together with the date it applies from
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.2
+  last_checked: 2026-12-11
+
+# --- Journal and summaries ---
+- id: journal-quarterly
+  fact: "The packaging accounting journal is filled in at least once a quarter; each entry has the date of placing on the market (for aggregated data, the last day of the period), the product unit, the method of receipt (manufactured or imported; 'returned' for registered reusable packaging), the method of operation (from those registered for the company) and the quantity in pieces, which may be negative"
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.3
+  last_checked: 2026-12-11
+- id: cumulative-accounting
+  fact: Cumulative (summed) packaging accounting is allowed for flows other than reusable non-deposit packaging when the company has not exceeded 5 tonnes of single-use packaging in previous years; recyclable and non-recyclable packaging are then entered separately, in units and tonnes
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.3.5
+  values: {single_use_threshold_t: 5}
+  last_checked: 2026-12-11
+- id: quarterly-summary-30-days
+  fact: After each calendar quarter, and no later than 30 calendar days from its end, the quarter's product accounting summary (suvestinė) is formed and approved in GPAIS
+  source: https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/
+  article: Rules for reports on product accounting and waste management organisation (Minister of Environment order No. D1-290, as amended by D1-820), point 4.3
+  values: {days_after_quarter: 30}
+  last_checked: 2026-12-11
+- id: annual-report-30-50-days
+  fact: The annual packaging report is formed in GPAIS no later than 30 calendar days after the end of the calendar year and submitted no later than 50 calendar days after it (30 January and 19 February in a non-leap year)
+  source: https://e-seimas.lrs.lt/rs/lasupplement/TAP/dc9ba21145bc11efb121d2fe3a0eff27/193c1c4c45bd11efb121d2fe3a0eff27/format/ISO_PDF/
+  article: Draft amendment (2024) to order No. D1-290; dates also listed by https://regsurance.com/?p=5179
+  values: {form_days: 30, submit_days: 50}
+  status: to-verify
+  last_checked: 2026-12-11
+
+# --- Tax and organisations ---
+- id: pollution-tax-feb-15
+  fact: The pollution tax on packaging waste for a calendar year is declared and paid by 15 February of the following year
+  source: https://mgk.lrv.lt/public/canonical/1786447136/1438/2026-04-03_Sprendimas_Nr.S-59_(7-2026-33).pdf
+  article: Law on Environmental Pollution Tax, as applied in Tax Disputes Commission decision S-59 (2026)
+  status: to-verify
+  last_checked: 2026-12-11
+- id: pro-licensed
+  fact: "The Environmental Protection Agency lists two licensed packaging waste organisations: Žaliasis taškas (licence 001, 23 May 2006) and Gamtos ateitis (licence 006, 28 April 2022)"
+  source: https://aaa.lrv.lt/en/extended-producer-responsibility/
+  last_checked: 2026-12-11
+- id: pro-one-month
+  fact: A producer or importer meeting obligations collectively must entrust them to an organisation within one month from the day of registration in the Register of Producers and Importers
+  source: https://e-seimas.lrs.lt/rs/legalact/TAK/5dc604704b8411f0a19dcea0bcc863ad/format/MSO2010_DOCX/
+  article: Law on the Management of Packaging and Packaging Waste No. IX-517, Article 10
+  last_checked: 2026-12-11
+
+# --- Law and PPWR ---
+- id: law-ix-517
+  fact: The Law on the Management of Packaging and Packaging Waste No. IX-517 (adopted 25 September 2001) sets producers' and importers' duties, including registration in the register and packaging accounting and reporting
+  source: https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.150891/asr
+  last_checked: 2026-12-11
+- id: ppwr-applies
+  fact: The main provisions of Regulation (EU) 2025/40 on packaging and packaging waste (PPWR) apply from 12 August 2026; the Commission is still to adopt delegated and implementing acts
+  source: https://aaa.lrv.lt/en/extended-producer-responsibility/
+  last_checked: 2026-12-11
+- id: ppwr-foreign-producers
+  fact: As of the Agency's notice of 2 September 2026, GPAIS could not yet register foreign producers through an authorised representative and was being updated for Regulation (EU) 2025/40
+  source: https://aaa.lrv.lt/en/extended-producer-responsibility/
+  last_checked: 2026-12-11
+- id: law-redraft-2026
+  fact: A draft law restating Law No. IX-517 to align it with Regulation (EU) 2025/40 was published by the Government in 2026; the current law was written before the Regulation
+  source: https://lrv.lt/media/viesa/saugykla/2026/6/CY4aICPFOZ0.pdf
+  last_checked: 2026-12-11
+
+# --- Bulk exchange ---
+- id: vvs-import
+  fact: GPAIS has a data exchange interface (VVS) through which product-unit lists and journal records can be imported from a company's own system; its results page shows each import
+  source: https://gpais.eu/documents/20143/28915/VVS%20vartotojo%20vadovas%20(EN).pdf
+  last_checked: 2026-12-11

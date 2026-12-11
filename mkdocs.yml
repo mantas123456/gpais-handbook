@@ -1,0 +1,101 @@
+site_name: GPAIS Packaging Handbook
+site_description: Free, practical guide to packaging accounting and reporting in Lithuania's GPAIS system.
+site_author: Mantas Valantinavicius
+site_url: https://mantas123456.github.io/gpais-handbook/
+repo_url: https://github.com/mantas123456/gpais-handbook
+repo_name: mantas123456/gpais-handbook
+edit_uri: edit/main/docs/
+copyright: >-
+  Text: CC BY 4.0 · Code: MIT ·
+  Not legal advice; the law and the Environmental Protection Agency take priority.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/tonnes.js
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Start here:
+      - "G1 Do I have GPAIS packaging duties?": start-here/g1-do-i-report.md
+      - "G2 Calendar": start-here/g2-calendar.md
+  - Foundations:
+      - "F1 The words GPAIS uses": foundations/f1-terms.md
+      - "F2 Laws, authorities and organisations": foundations/f2-who-is-who.md
+  - Workflow:
+      - "W1 Register": workflow/w1-register.md
+      - "W2 Product-unit list": workflow/w2-product-list.md
+      - "W3 Journal": workflow/w3-journal.md
+      - "W4 Quarterly summary": workflow/w4-quarterly-summary.md
+      - "W5 Annual report and tax": workflow/w5-annual-report.md
+  - Data preparation:
+      - "D1 From client files to a journal": data-prep/d1-from-client-files.md
+      - "D2 Matching sales to packaging": data-prep/d2-matching-packaging.md
+      - "D3 Checks before filing": data-prep/d3-checks-before-filing.md
+      - "D4 Bulk upload (XML, VVS)": data-prep/d4-bulk-upload.md
+      - "D5 Audit trail": data-prep/d5-audit-trail.md
+  - Tools:
+      - "Tonnes calculator": tools/tonnes-calculator.md
+  - Reference:
+      - Glossary: reference/glossary.md
+      - Roadmap: reference/roadmap.md
+      - Changelog: reference/changelog.md
+      - About: reference/about.md

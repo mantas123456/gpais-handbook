@@ -1,0 +1,7 @@
+.md-typeset .calc input { width: 100%; max-width: 12rem; }
+.md-typeset .calc table { font-size: 0.75rem; }
+.md-typeset .calc-warn { border-left: 4px solid var(--md-accent-fg-color); padding-left: 0.6rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.md-typeset .calc input { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 0.2rem; padding: 0.2rem 0.4rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.md-typeset .calc label { display: inline-flex; gap: 0.5rem; align-items: center; font-weight: 700; }
+.md-typeset .calc button { border: 1px solid var(--md-primary-fg-color); color: var(--md-primary-fg-color); border-radius: 0.2rem; padding: 0.2rem 0.7rem; cursor: pointer; }
