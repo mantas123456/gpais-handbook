@@ -46,6 +46,47 @@ extra_javascript:
 
 plugins:
   - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: lt
+          name: Lietuvių
+          build: true
+          site_name: GPAIS pakuočių vadovas
+          nav_translations:
+            Home: Pradžia
+            Start here: Pradėkite čia
+            "G1 Do I have GPAIS packaging duties?": "G1 Ar turiu pareigų GPAIS?"
+            "G2 Calendar": "G2 Terminų kalendorius"
+            Foundations: Pagrindai
+            "F1 The words GPAIS uses": "F1 GPAIS sąvokos"
+            "F2 Laws, authorities and organisations": "F2 Teisės aktai, institucijos, organizacijos"
+            Workflow: Darbų eiga
+            "W1 Register": "W1 Registracija"
+            "W2 Product-unit list": "W2 Prekinių vienetų sąrašas"
+            "W3 Journal": "W3 Žurnalas"
+            "W4 Quarterly summary": "W4 Ketvirčio suvestinė"
+            "W5 Annual report and tax": "W5 Metinė ataskaita ir mokestis"
+            Data preparation: Duomenų paruošimas
+            "D1 From client files to a journal": "D1 Nuo kliento failų iki žurnalo"
+            "D2 Matching sales to packaging": "D2 Pardavimų siejimas su pakuotėmis"
+            "D3 Checks before filing": "D3 Patikros prieš teikiant"
+            "D4 Bulk upload (XML, VVS)": "D4 Masinis įkėlimas (XML, VVS)"
+            "D5 Audit trail": "D5 Audito seka"
+            Tools: Įrankiai
+            "Tonnes calculator": "Tonų skaičiuoklė"
+            Reference: Žinynas
+            Glossary: Žodynėlis
+            Roadmap: Planas
+            Changelog: Pakeitimai
+            About: Apie
 
 markdown_extensions:
   - abbr

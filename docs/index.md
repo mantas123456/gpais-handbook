@@ -54,6 +54,6 @@ The dates and their sources are in [G2 Calendar](start-here/g2-calendar.md).
 
 ## Languages
 
-English first. A Lithuanian edition is planned; GPAIS's own terms are kept in
-Lithuanian throughout, with an English gloss, so the two editions match the
-screens you will see. See the [roadmap](reference/roadmap.md).
+In English and Lithuanian; switch at the top of the page. GPAIS's own terms
+are kept in Lithuanian throughout, with an English gloss, so both editions
+match the screens you will see. See the [roadmap](reference/roadmap.md).

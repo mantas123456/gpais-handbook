@@ -38,5 +38,8 @@ mkdocs build --strict
 
 ## Languages
 
-English pages now. The Lithuanian edition will be added as a second language
-(planned 0.3); keep page slugs stable so the two editions pair up.
+English (`page.md`) and Lithuanian (`page.lt.md`), paired by file name through
+mkdocs-static-i18n (suffix structure). Every change to an English page is made to
+its Lithuanian twin in the same commit; nav labels are translated in `mkdocs.yml`
+(`nav_translations`). The calculator reads the page language
+(`javascripts/tonnes.js`). Lithuanian uses a decimal comma in prose and tables.
