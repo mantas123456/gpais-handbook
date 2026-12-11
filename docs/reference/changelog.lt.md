@@ -1,5 +1,11 @@
 # Pakeitimai
 
+## 0.6 (2026 m. gruodis)
+
+- Nauja dalis Baterijos: B1 kas pasikeitė (ES baterijų reglamentas, apskaita
+  nuo 2026 m. ne GPAIS, ataskaitas teikia organizacija) ir ką daryti. Du faktai
+  iš pranešimo spaudai pažymėti kaip tikrintini.
+
 ## 0.4 (2026 m. gruodis)
 
 - Naujas puslapis W6 Kombinuotos pakuotės, abiem kalbomis, su testu patikrintu

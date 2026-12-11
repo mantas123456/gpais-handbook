@@ -21,6 +21,8 @@ last_checked: 2026-12-11
 | Sudėtinė pakuotė | Composite packaging (parts separable by hand) | [W6](../workflow/w6-combined-packaging.md) |
 | Perdirbama | Recyclable | [F1](../foundations/f1-terms.md) |
 | Svoris | Weight | [F1](../foundations/f1-terms.md) |
+| Baterijos ir akumuliatoriai | Batteries and accumulators | [B1](../batteries/b1-batteries.md) |
+| Nešiojamosios baterijos | Portable batteries | [B1](../batteries/b1-batteries.md) |
 | Žurnalas | Journal | [W3](../workflow/w3-journal.md) |
 | Suvestinė | (Quarterly) summary | [W4](../workflow/w4-quarterly-summary.md) |
 | Metinė ataskaita | Annual report | [W5](../workflow/w5-annual-report.md) |

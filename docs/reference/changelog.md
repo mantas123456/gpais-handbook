@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6 (December 2026)
+
+- New track Batteries: B1 what changed (EU Batteries Regulation, records moved
+  out of GPAIS from 2026, organisation reports) and what to do. Two facts from
+  a press release marked *to verify*.
+
 ## 0.4 (December 2026)
 
 - New page W6 Combined packaging (*kombinuota pakuotė*), in both languages, with
