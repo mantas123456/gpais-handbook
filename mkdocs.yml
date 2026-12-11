@@ -87,6 +87,7 @@ plugins:
             "D5 Audit trail": "D5 Audito seka"
             Tools: Įrankiai
             "Tonnes calculator": "Tonų skaičiuoklė"
+            "Excel templates": "Excel šablonai"
             Reference: Žinynas
             Glossary: Žodynėlis
             Roadmap: Planas
@@ -145,6 +146,7 @@ nav:
       - "D5 Audit trail": data-prep/d5-audit-trail.md
   - Tools:
       - "Tonnes calculator": tools/tonnes-calculator.md
+      - "Excel templates": tools/templates.md
   - Reference:
       - Glossary: reference/glossary.md
       - Roadmap: reference/roadmap.md

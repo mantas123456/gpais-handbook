@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7 (December 2026)
+
+- Two Excel templates, bilingual: product-unit list worksheet and journal
+  reconciliation workbook, with checks; recalculated and tested on every build.
+
 ## 0.65 (December 2026)
 
 - New track Electrical equipment: E1 EEĮ registration, six categories, product

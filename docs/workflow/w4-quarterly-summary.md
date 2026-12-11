@@ -29,6 +29,8 @@ the quarter's end.
    form the summary again.
 5. Approve it.
 
+A worksheet for this step: [Excel templates](../tools/templates.md).
+
 ## Common mistakes
 
 - **Approving without a comparison.** The summary is only as right as the

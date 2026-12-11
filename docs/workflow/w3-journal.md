@@ -64,6 +64,8 @@ With the lines from [W2](w2-product-list.md):
 In April, 40 sets came back. Pavyzdys recorded −40 pieces, which brings the
 quarter's packaging to 0.083327 t.
 
+A worksheet for this step: [Excel templates](../tools/templates.md).
+
 ## Common mistakes
 
 - **Netting returns away silently.** Record them, so the journal matches the

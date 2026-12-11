@@ -65,6 +65,8 @@ Su eilutėmis iš [W2](w2-product-list.md):
 Balandį grįžo 40 rinkinių. Pavyzdys įrašė −40 vnt., ir ketvirčio pakuočių
 kiekis tapo 0,083327 t.
 
+Šiam žingsniui skirtas darbalapis: [Excel šablonai](../tools/templates.md).
+
 ## Dažnos klaidos
 
 - **Grąžinimai nutylimi.** Užregistruokite juos, kad žurnalas atitiktų

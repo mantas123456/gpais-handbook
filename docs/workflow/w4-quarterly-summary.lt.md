@@ -29,6 +29,8 @@ ketvirčio pabaigos.
    suformuokite suvestinę iš naujo.
 5. Patvirtinkite.
 
+Šiam žingsniui skirtas darbalapis: [Excel šablonai](../tools/templates.md).
+
 ## Dažnos klaidos
 
 - **Tvirtinama be palyginimo.** Suvestinė tiksli tiek, kiek tikslūs už jos

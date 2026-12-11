@@ -15,8 +15,9 @@ GitHub Pages. Sister projects with the same conventions:
 ## Checks before every commit
 
 ```bash
+python scripts/build_templates.py  # Excel templates into docs/downloads (not committed)
 python scripts/check_facts.py   # 0 errors
-pytest -q                       # worked examples
+pytest -q                       # worked examples; templates recalculated if LibreOffice is installed
 mkdocs build --strict
 ```
 

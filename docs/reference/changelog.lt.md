@@ -1,5 +1,11 @@
 # Pakeitimai
 
+## 0.7 (2026 m. gruodis)
+
+- Du dvikalbiai Excel šablonai: prekinių vienetų sąrašo darbalapis ir žurnalo
+  sutikrinimo darbaknygė su patikromis; perskaičiuojami ir testuojami kiekvieno
+  surinkimo metu.
+
 ## 0.65 (2026 m. gruodis)
 
 - Nauja dalis Elektros įranga: E1 EEĮ registracija, šešios kategorijos,

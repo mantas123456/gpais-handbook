@@ -63,6 +63,8 @@ the smallest step is 1 g. Pavyzdys weighed ten wraps (35 g) and recorded
 Every number here is recomputed by `tests/test_worked_examples.py`. Try your
 own in the [tonnes calculator](../tools/tonnes-calculator.md).
 
+A worksheet for this step: [Excel templates](../tools/templates.md).
+
 ## Common mistakes
 
 - **Items per package read the wrong way round.** It is how many items one

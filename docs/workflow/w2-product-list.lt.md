@@ -64,6 +64,8 @@ pasvėrė dešimt plėvelių (35 g) ir įrašė 4 g, pažymėdama apvalinimą.
 Kiekvieną skaičių perskaičiuoja `tests/test_worked_examples.py`. Išbandykite
 savo duomenis [tonų skaičiuoklėje](../tools/tonnes-calculator.md).
 
+Šiam žingsniui skirtas darbalapis: [Excel šablonai](../tools/templates.md).
+
 ## Dažnos klaidos
 
 - **Vienetų skaičius pakuotėje suprastas atvirkščiai.** Tai, kiek vienetų

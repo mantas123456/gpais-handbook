@@ -24,6 +24,10 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-dev.txt
       - run: pip install -r requirements-dev.txt
+      - name: LibreOffice, to recalculate the templates in the tests
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libreoffice-calc
+      - name: Build the Excel templates
+        run: python scripts/build_templates.py
       - name: Facts have sources and recent check dates; pages cite known facts
         run: python scripts/check_facts.py
       - name: Worked-example numbers
