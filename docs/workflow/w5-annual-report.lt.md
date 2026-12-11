@@ -2,7 +2,7 @@
 step: W5
 status: draft
 last_checked: 2026-12-11
-facts: [annual-report-30-50-days, pollution-tax-feb-15, pro-licensed]
+facts: [packaging-rules-348, annual-report-30-50-days, pollution-tax-feb-15, pro-licensed]
 ---
 
 # W5 Metinė ataskaita ir mokestis už aplinkos teršimą
@@ -21,7 +21,7 @@ GPAIS apskaitą vedantis žmogus, kartu su finansais dėl mokesčio.
 - Ataskaita **pateikiama** per 50 dienų (vasario 19 d.).
 - Mokestis deklaruojamas ir sumokamas iki **vasario 15 d.**, jei taikomas.
 
-Šios datos vadove pažymėtos kaip tikrintinos; žr. [G2](../start-here/g2-calendar.md).
+Šaltiniai ir taisyklė veiklą nutraukiančiai įmonei: [G2](../start-here/g2-calendar.md).
 
 ## Žingsniai
 
@@ -49,10 +49,11 @@ GPAIS apskaitą vedantis žmogus, kartu su finansais dėl mokesčio.
 
 ## Šaltiniai
 
-- Įsakymo D1-290 pakeitimo projektas (2024 m.):
-  [e-seimas](https://e-seimas.lrs.lt/rs/lasupplement/TAP/dc9ba21145bc11efb121d2fe3a0eff27/193c1c4c45bd11efb121d2fe3a0eff27/format/ISO_PDF/).
+- Pakuočių ir pakuočių atliekų tvarkymo taisyklės (įsakymas Nr. 348),
+  27.4 punktas: [e-seimas](https://e-seimas.lrs.lt/rs/actualedition/1e2e7bc0a8d611e7a65c90dfe4655c64/tOdiKyfejI/).
+- Mokesčio už aplinkos teršimą įstatymo 9 straipsnis:
+  [infolex](https://www.infolex.lt/ta/5179:str9); Aplinkos apsaugos
+  departamentas, [Mokesčiai](https://aad.lrv.lt/lt/veiklos-sritys/imonems/mokesciai/).
 - GPAIS,
   [gamintojų ir importuotojų vadovas (EN)](https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded),
   3.5 skyrius.
-- Mokestinių ginčų komisija, 2026-04-03 sprendimas Nr. S-59:
-  [mgk.lrv.lt](https://mgk.lrv.lt/public/canonical/1786447136/1438/2026-04-03_Sprendimas_Nr.S-59_(7-2026-33).pdf).

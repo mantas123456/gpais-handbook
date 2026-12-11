@@ -43,8 +43,6 @@ the quarter's end.
 
 ## Sources
 
-- Order No. D1-290, point 4.3:
-  [e-seimas](https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/).
 - GPAIS,
   [producers' and importers' guide (EN)](https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded),
   section 3.4.

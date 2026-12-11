@@ -1,5 +1,13 @@
 # Pakeitimai
 
+## 0.3 (2026 m. gruodis)
+
+- Metinės ataskaitos (sausio 30 d. / vasario 19 d.) ir mokesčio už aplinkos
+  teršimą (vasario 15 d.) terminai patvirtinti teisės aktuose; tikrintinų faktų
+  nebeliko.
+- Pataisymas: pakuočių terminus nustato Pakuočių taisyklės (įsakymas Nr. 348), o
+  ne įsakymas D1-290, skirtas kitiems gaminių srautams.
+
 ## 0.2 (2026 m. gruodis)
 
 - Lietuviškas leidimas: visi puslapiai, dvikalbė tonų skaičiuoklė, kalbos

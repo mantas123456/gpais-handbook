@@ -43,8 +43,6 @@ ketvirčio pabaigos.
 
 ## Šaltiniai
 
-- Įsakymas Nr. D1-290, 4.3 punktas:
-  [e-seimas](https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/).
 - GPAIS,
   [gamintojų ir importuotojų vadovas (EN)](https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded),
   3.4 skyrius.

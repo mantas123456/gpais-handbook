@@ -13,8 +13,7 @@ and the
 ## Review status
 
 Every page is a **draft**, self-reviewed by the author. Facts are kept in one
-file, each with its source and the date it was last checked; two are marked
-*to verify*. A page will be marked reviewed only after an external
+file, each with its source and the date it was last checked. A page will be marked reviewed only after an external
 practitioner has read it.
 
 ## Help review

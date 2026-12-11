@@ -2,7 +2,7 @@
 step: F2
 status: draft
 last_checked: 2026-12-11
-facts: [gpais-system, law-ix-517, pro-licensed, ppwr-applies, law-redraft-2026]
+facts: [packaging-rules-348, gpais-system, law-ix-517, pro-licensed, ppwr-applies, law-redraft-2026]
 ---
 
 # F2 Teisės aktai, institucijos ir organizacijos
@@ -14,7 +14,8 @@ facts: [gpais-system, law-ix-517, pro-licensed, ppwr-applies, law-redraft-2026]
 | Pakuočių ir pakuočių atliekų tvarkymo įstatymas Nr. IX-517 | Gamintojų ir importuotojų pareigas: registraciją, apskaitą, ataskaitas, užduotis |
 | Atliekų tvarkymo įstatymas | Bendras atliekų taisykles ir principą „teršėjas moka“ |
 | Mokesčio už aplinkos teršimą įstatymas | Mokestį už pakuočių atliekas, kai užduotys neįvykdomos kitais būdais |
-| Įsakymas Nr. D1-290, Gaminių apskaitos ir atliekų tvarkymo organizavimo veiklos ataskaitų teikimo taisyklės | Kaip ir kada GPAIS vedama apskaita ir teikiamos ataskaitos |
+| 2002 m. įsakymas Nr. 348, Pakuočių ir pakuočių atliekų tvarkymo taisyklės | Kaip ir kada GPAIS vedama pakuočių apskaita ir teikiamos ataskaitos |
+| Įsakymas Nr. D1-290, Gaminių apskaitos ir atliekų tvarkymo organizavimo veiklos ataskaitų teikimo taisyklės | Tas pats kitiems gaminių srautams (baterijoms, elektros ir elektroninei įrangai, transporto priemonėms, kitiems apmokestinamiesiems gaminiams), ne pakuotėms |
 | Reglamentas (ES) 2025/40 (PPWR) | ES pakuočių taisykles, pagrindinės nuostatos taikomos nuo 2026 m. rugpjūčio 12 d. |
 
 Nacionalinis įstatymas parašytas iki ES reglamento. 2026 m. Vyriausybė
@@ -48,5 +49,6 @@ juos paruošia paslaugų teikėjas.
   [e-seimas](https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.150891/asr).
 - 2026 m. įstatymų projektų aiškinamasis raštas:
   [lrv.lt](https://lrv.lt/media/viesa/saugykla/2026/6/CY4aICPFOZ0.pdf).
+- Įsakymas Nr. 348, 27 punktas: [e-seimas](https://e-seimas.lrs.lt/rs/actualedition/1e2e7bc0a8d611e7a65c90dfe4655c64/tOdiKyfejI/).
 - Įsakymas Nr. D1-290:
   [e-seimas](https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.344990/asr).

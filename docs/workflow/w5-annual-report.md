@@ -2,7 +2,7 @@
 step: W5
 status: draft
 last_checked: 2026-12-11
-facts: [annual-report-30-50-days, pollution-tax-feb-15, pro-licensed]
+facts: [packaging-rules-348, annual-report-30-50-days, pollution-tax-feb-15, pro-licensed]
 ---
 
 # W5 Annual report and the pollution tax
@@ -21,7 +21,7 @@ The GPAIS record keeper, with finance for the tax.
 - Report **submitted** within 50 days (19 February).
 - Pollution tax declared and paid by **15 February**, where due.
 
-These dates are marked *to verify* in this handbook; see [G2](../start-here/g2-calendar.md).
+Sources and the rule for a company that stops trading: [G2](../start-here/g2-calendar.md).
 
 ## Steps
 
@@ -48,10 +48,11 @@ These dates are marked *to verify* in this handbook; see [G2](../start-here/g2-c
 
 ## Sources
 
-- Draft amendment of order D1-290 (2024):
-  [e-seimas](https://e-seimas.lrs.lt/rs/lasupplement/TAP/dc9ba21145bc11efb121d2fe3a0eff27/193c1c4c45bd11efb121d2fe3a0eff27/format/ISO_PDF/).
+- Rules on the Management of Packaging and Packaging Waste (order No. 348),
+  point 27.4: [e-seimas](https://e-seimas.lrs.lt/rs/actualedition/1e2e7bc0a8d611e7a65c90dfe4655c64/tOdiKyfejI/).
+- Law on Environmental Pollution Tax, Article 9:
+  [infolex](https://www.infolex.lt/ta/5179:str9); Environmental Protection
+  Department, [Taxes](https://aad.lrv.lt/lt/veiklos-sritys/imonems/mokesciai/).
 - GPAIS,
   [producers' and importers' guide (EN)](https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded),
   section 3.5.
-- Tax Disputes Commission, decision S-59 of 3 April 2026:
-  [mgk.lrv.lt](https://mgk.lrv.lt/public/canonical/1786447136/1438/2026-04-03_Sprendimas_Nr.S-59_(7-2026-33).pdf).

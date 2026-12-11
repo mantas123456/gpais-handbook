@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3 (December 2026)
+
+- Annual report (30 January / 19 February) and pollution tax (15 February)
+  deadlines confirmed in the legal texts; no fact is marked *to verify* any more.
+- Correction: packaging deadlines come from the Packaging Rules (order No. 348),
+  not order D1-290, which covers the other product flows.
+
 ## 0.2 (December 2026)
 
 - Lithuanian edition of every page, a bilingual tonnes calculator and a

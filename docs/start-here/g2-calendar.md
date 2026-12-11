@@ -2,7 +2,7 @@
 step: G2
 status: draft
 last_checked: 2026-12-11
-facts: [register-before-market, product-list-5-days, journal-quarterly, quarterly-summary-30-days, annual-report-30-50-days, pollution-tax-feb-15, pro-one-month]
+facts: [packaging-rules-348, register-before-market, product-list-5-days, journal-quarterly, quarterly-summary-30-days, annual-report-30-50-days, pollution-tax-feb-15, pro-one-month]
 ---
 
 # G2 Calendar: every GPAIS packaging deadline
@@ -41,17 +41,16 @@ days; do not plan on the weekend.
 
 | What | Deadline for the 2026 year | Source |
 |---|---|---|
-| Annual packaging report formed in GPAIS | 30 January 2027 (30 days after year end) | see note |
-| Annual packaging report submitted | 19 February 2027 (50 days after year end) | see note |
-| Pollution tax on packaging waste declared and paid, if due | 15 February 2027 | see note |
+| Annual packaging report formed in GPAIS | 30 January 2027 (30 days after year end) | Packaging Rules, point 27.4 |
+| Annual packaging report submitted to the Agency | 19 February 2027 (50 days after year end) | Packaging Rules, point 27.4 |
+| Pollution tax on packaging waste declared and paid, if due | 15 February 2027 | Pollution Tax Law, Art. 9 |
 
-!!! note "Two dates still to confirm in the consolidated text"
-    The 30- and 50-day annual deadlines come from the 2024 draft amendment of
-    the reporting rules (order D1-290) and are the dates practitioners use.
-    The 15 February tax date comes from a 2026 Tax Disputes Commission decision
-    applying the Pollution Tax Law. Both are marked *to verify* in the
-    handbook's [facts file](https://github.com/mantas123456/gpais-handbook/blob/main/data/regulations.yml)
-    until checked against the consolidated legal text.
+!!! note "Which rules set these dates"
+    Packaging deadlines are in the **Rules on the Management of Packaging and
+    Packaging Waste** (order No. 348 of 2002), not in order D1-290, which covers
+    batteries, electrical equipment, vehicles and other taxable products. A
+    company that stops trading or deregisters forms and submits its annual
+    report before it does so, not in the following year.
 
 ## Worked example: counting the days
 
@@ -73,14 +72,13 @@ Every date on this page is recomputed by a test
 
 ## Sources
 
-- Order No. D1-290, point 4.3, as amended by order D1-820:
-  [e-seimas](https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/).
-- Draft amendment of order D1-290 (2024):
-  [e-seimas](https://e-seimas.lrs.lt/rs/lasupplement/TAP/dc9ba21145bc11efb121d2fe3a0eff27/193c1c4c45bd11efb121d2fe3a0eff27/format/ISO_PDF/).
+- Rules on the Management of Packaging and Packaging Waste (order No. 348),
+  point 27.4: [e-seimas](https://e-seimas.lrs.lt/rs/actualedition/1e2e7bc0a8d611e7a65c90dfe4655c64/tOdiKyfejI/).
+- Law on Environmental Pollution Tax, Article 9:
+  [infolex](https://www.infolex.lt/ta/5179:str9); Environmental Protection
+  Department, [Taxes](https://aad.lrv.lt/lt/veiklos-sritys/imonems/mokesciai/).
 - GPAIS,
   [producers' and importers' guide (EN)](https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded),
   sections 2.1.1.1, 3.2, 3.3 and 3.4.
 - Law No. IX-517, Article 10:
   [e-seimas](https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.150891/asr).
-- Tax Disputes Commission, decision S-59 of 3 April 2026:
-  [mgk.lrv.lt](https://mgk.lrv.lt/public/canonical/1786447136/1438/2026-04-03_Sprendimas_Nr.S-59_(7-2026-33).pdf).

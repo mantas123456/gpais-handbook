@@ -14,8 +14,7 @@ ir
 ## Peržiūros būsena
 
 Kiekvienas puslapis yra **juodraštis**, peržiūrėtas paties autoriaus. Faktai
-laikomi viename faile, kiekvienas su šaltiniu ir paskutinės patikros data; du
-pažymėti kaip tikrintini. Puslapis bus pažymėtas peržiūrėtu tik tada, kai jį
+laikomi viename faile, kiekvienas su šaltiniu ir paskutinės patikros data. Puslapis bus pažymėtas peržiūrėtu tik tada, kai jį
 perskaitys išorinis praktikas.
 
 ## Padėkite peržiūrėti

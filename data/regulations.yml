@@ -2,6 +2,7 @@
 # last_checked is older than 90 days and fails at 180. Update the date only after
 # re-reading the source. `status: to-verify` marks a fact read in a secondary or
 # draft source that still needs the consolidated legal text; pages say so.
+# None is open since 2026-12-11.
 
 # --- System and register ---
 - id: gpais-system
@@ -49,25 +50,23 @@
   values: {single_use_threshold_t: 5}
   last_checked: 2026-12-11
 - id: quarterly-summary-30-days
-  fact: After each calendar quarter, and no later than 30 calendar days from its end, the quarter's product accounting summary (suvestinė) is formed and approved in GPAIS
-  source: https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/
-  article: Rules for reports on product accounting and waste management organisation (Minister of Environment order No. D1-290, as amended by D1-820), point 4.3
+  fact: After each calendar quarter, and no later than 30 calendar days from its end, the quarter's packaging accounting summary (suvestinė) is formed and approved in GPAIS
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.4 (packaging); the same 30 days for products is in order No. D1-290, point 4.3
   values: {days_after_quarter: 30}
   last_checked: 2026-12-11
 - id: annual-report-30-50-days
-  fact: The annual packaging report is formed in GPAIS no later than 30 calendar days after the end of the calendar year and submitted no later than 50 calendar days after it (30 January and 19 February in a non-leap year)
-  source: https://e-seimas.lrs.lt/rs/lasupplement/TAP/dc9ba21145bc11efb121d2fe3a0eff27/193c1c4c45bd11efb121d2fe3a0eff27/format/ISO_PDF/
-  article: Draft amendment (2024) to order No. D1-290; dates also listed by https://regsurance.com/?p=5179
+  fact: After the calendar year, the annual packaging accounting report is formed no later than 30 calendar days from its end and submitted to the Environmental Protection Agency for assessment no later than 50 calendar days from its end (30 January and 19 February in a non-leap year); a company that stops or deregisters forms and submits it before that
+  source: https://e-seimas.lrs.lt/rs/actualedition/1e2e7bc0a8d611e7a65c90dfe4655c64/tOdiKyfejI/
+  article: Rules on the Management of Packaging and Packaging Waste (Minister of Environment order No. 348 of 27 June 2002), point 27.4; GPAIS's own news gave the same dates (30 January, 19 February 2019) at https://www.gpais.eu/en/Naujienu-archyvas
   values: {form_days: 30, submit_days: 50}
-  status: to-verify
   last_checked: 2026-12-11
 
 # --- Tax and organisations ---
 - id: pollution-tax-feb-15
-  fact: The pollution tax on packaging waste for a calendar year is declared and paid by 15 February of the following year
-  source: https://mgk.lrv.lt/public/canonical/1786447136/1438/2026-04-03_Sprendimas_Nr.S-59_(7-2026-33).pdf
-  article: Law on Environmental Pollution Tax, as applied in Tax Disputes Commission decision S-59 (2026)
-  status: to-verify
+  fact: The environmental pollution tax, including the tax on packaging waste, is paid and its declaration submitted to the State Tax Inspectorate after the tax period ends, by 15 February of the following calendar year; the Environmental Protection Department repeats the date each January
+  source: https://aad.lrv.lt/lt/veiklos-sritys/imonems/mokesciai/
+  article: Law on Environmental Pollution Tax, Article 9; law text at https://www.infolex.lt/ta/5179:str9
   last_checked: 2026-12-11
 - id: pro-licensed
   fact: "The Environmental Protection Agency lists two licensed packaging waste organisations: Žaliasis taškas (licence 001, 23 May 2006) and Gamtos ateitis (licence 006, 28 April 2022)"
@@ -80,6 +79,11 @@
   last_checked: 2026-12-11
 
 # --- Law and PPWR ---
+- id: packaging-rules-348
+  fact: Packaging accounting and its reports (journal, quarterly summary, annual report) are set by the Rules on the Management of Packaging and Packaging Waste, approved by Minister of Environment order No. 348 of 27 June 2002; order No. D1-290 covers the other product flows (batteries, electrical equipment, vehicles, other taxable products)
+  source: https://e-seimas.lrs.lt/rs/actualedition/1e2e7bc0a8d611e7a65c90dfe4655c64/tOdiKyfejI/
+  article: Order No. 348, point 27; scope of order No. D1-290 in its point 1 at https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/
+  last_checked: 2026-12-11
 - id: law-ix-517
   fact: The Law on the Management of Packaging and Packaging Waste No. IX-517 (adopted 25 September 2001) sets producers' and importers' duties, including registration in the register and packaging accounting and reporting
   source: https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.150891/asr
