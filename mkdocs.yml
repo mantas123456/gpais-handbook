@@ -74,6 +74,7 @@ plugins:
             "W3 Journal": "W3 Žurnalas"
             "W4 Quarterly summary": "W4 Ketvirčio suvestinė"
             "W5 Annual report and tax": "W5 Metinė ataskaita ir mokestis"
+            "W6 Combined packaging": "W6 Kombinuotos pakuotės"
             Data preparation: Duomenų paruošimas
             "D1 From client files to a journal": "D1 Nuo kliento failų iki žurnalo"
             "D2 Matching sales to packaging": "D2 Pardavimų siejimas su pakuotėmis"
@@ -127,6 +128,7 @@ nav:
       - "W3 Journal": workflow/w3-journal.md
       - "W4 Quarterly summary": workflow/w4-quarterly-summary.md
       - "W5 Annual report and tax": workflow/w5-annual-report.md
+      - "W6 Combined packaging": workflow/w6-combined-packaging.md
   - Data preparation:
       - "D1 From client files to a journal": data-prep/d1-from-client-files.md
       - "D2 Matching sales to packaging": data-prep/d2-matching-packaging.md

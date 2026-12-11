@@ -62,6 +62,35 @@
   values: {form_days: 30, submit_days: 50}
   last_checked: 2026-12-11
 
+# --- Combined packaging ---
+- id: combined-definition
+  fact: "Combined packaging (kombinuota pakuotė) is multi-layer packaging made of two or more different materials that cannot be separated from each other by hand or by simple physical means; packaging whose materials can be separated by hand is composite (sudėtinė), not combined"
+  source: https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.179369/format/ISO_PDF/
+  article: Rules on the Management of Packaging and Packaging Waste (order No. 348), definitions; the separable/inseparable distinction as explained by the licensed organisation Žaliasis taškas at https://www.zaliasistaskas.lt/pakuociu-rusys/
+  last_checked: 2026-12-11
+- id: combined-composition
+  fact: For combined packaging the composition is given in percent by the materials used (glass, plastic, PET, paper or cardboard, ferrous metal, aluminium, wood, other), taken from GPAIS's sample list or the packaging manufacturer; in GPAIS it is entered in a combined-packaging classifier, which can be reused across product units, and the percentages must total 100
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.2.2, citing Packaging Rules points 24.2 and 24.3
+  values: {total_percent: 100}
+  last_checked: 2026-12-11
+- id: combined-codes
+  fact: "In the packaging type classifier CL130 valid from 1 January 2022, combined packaging has its own codes: 009 empty, 019 primary, 029 secondary (tertiary), 039 and 049 reusable, 069 and 079 used for own needs; before 2022 the codes split combined packaging into paper-based and other. In the XML a packaging line carries a `kombinuota` element per material, with `medziaga` (classifier CL161) and `procentas` (two decimals)"
+  source: https://gpais.eu/documents/20143/28915/VVS%20vartotojo%20vadovas%20(EN).pdf
+  article: GPAIS XML schemas gpais-klasifikatoriai.xsd (CL130, CL161) and gpais-vvs-produktai.xsd (KombinuotaPakuote), published for the VVS interface
+  last_checked: 2026-12-11
+- id: combined-tax-line
+  fact: The Law on Environmental Pollution Tax defines combined packaging as multi-layer packaging made of several materials and lists it as its own line in the packaging waste tax rates
+  source: https://faolex.fao.org/docs/pdf/lit181600.pdf
+  article: Law on Environmental Pollution Tax No. VIII-1183, Article 2 and the packaging rates annex (consolidated text as published by FAOLEX)
+  last_checked: 2026-12-11
+- id: ppwr-composite
+  fact: "Under Regulation (EU) 2025/40, composite packaging is a packaging unit of two or more different materials that cannot be separated manually; a material that is an insignificant part of the unit, and in any case no more than 5% of its total mass, does not make it composite"
+  source: https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng
+  article: Regulation (EU) 2025/40, Article 3(1), point (24), as summarised by https://regsurance.com/?p=6005; wording still to be read in the Official Journal
+  status: to-verify
+  last_checked: 2026-12-11
+
 # --- Tax and organisations ---
 - id: pollution-tax-feb-15
   fact: The environmental pollution tax, including the tax on packaging waste, is paid and its declaration submitted to the State Tax Inspectorate after the tax period ends, by 15 February of the following calendar year; the Environmental Protection Department repeats the date each January

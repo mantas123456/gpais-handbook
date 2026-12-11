@@ -17,6 +17,8 @@ last_checked: 2026-12-11
 | Rūšis | Packaging type (material and use) | [F1](../foundations/f1-terms.md) |
 | Vienkartinė / daugkartinė | Single-use / reusable | [F1](../foundations/f1-terms.md) |
 | Užstatinė | Deposit (packaging) | [G1](../start-here/g1-do-i-report.md) |
+| Kombinuota pakuotė | Combined packaging (layers not separable by hand) | [W6](../workflow/w6-combined-packaging.md) |
+| Sudėtinė pakuotė | Composite packaging (parts separable by hand) | [W6](../workflow/w6-combined-packaging.md) |
 | Perdirbama | Recyclable | [F1](../foundations/f1-terms.md) |
 | Svoris | Weight | [F1](../foundations/f1-terms.md) |
 | Žurnalas | Journal | [W3](../workflow/w3-journal.md) |

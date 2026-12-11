@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4 (December 2026)
+
+- New page W6 Combined packaging (*kombinuota pakuotė*), in both languages, with
+  a tested worked example.
+
 ## 0.3 (December 2026)
 
 - Annual report (30 January / 19 February) and pollution tax (15 February)

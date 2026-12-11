@@ -8,7 +8,14 @@ from decimal import Decimal
 import pytest
 import yaml
 
-from gpaiscalc import PackagingLine, add_days, quarter_end, tonnes_by_material, tonnes_for
+from gpaiscalc import (
+    PackagingLine,
+    add_days,
+    quarter_end,
+    tonnes_by_material,
+    tonnes_by_share,
+    tonnes_for,
+)
 
 D = Decimal
 TEA_SET = [
@@ -63,3 +70,13 @@ def test_facts_used_by_the_examples_match_the_facts_file() -> None:
     assert facts["quarterly-summary-30-days"]["values"]["days_after_quarter"] == 30
     assert facts["annual-report-30-50-days"]["values"] == {"form_days": 30, "submit_days": 50}
     assert facts["product-list-fields"]["values"]["weight_decimals_t"] == 6
+
+
+def test_w6_coffee_pouch() -> None:
+    """W6: 10 000 combined coffee pouches of 12 g, 70 % plastic, 20 % aluminium, 10 % paper."""
+    pouch = PackagingLine("coffee pouch", "combined", D("0.000012"), 1)
+    assert tonnes_for(10_000, [pouch]) == D("0.12")
+    split = tonnes_by_share(10_000, pouch, {"plastic": D(70), "aluminium": D(20), "paper": D(10)})
+    assert split == {"plastic": D("0.084"), "aluminium": D("0.024"), "paper": D("0.012")}
+    with pytest.raises(ValueError):
+        tonnes_by_share(1, pouch, {"plastic": D(70), "aluminium": D(20)})

@@ -1,5 +1,10 @@
 # Pakeitimai
 
+## 0.4 (2026 m. gruodis)
+
+- Naujas puslapis W6 Kombinuotos pakuotės, abiem kalbomis, su testu patikrintu
+  pavyzdžiu.
+
 ## 0.3 (2026 m. gruodis)
 
 - Metinės ataskaitos (sausio 30 d. / vasario 19 d.) ir mokesčio už aplinkos

@@ -22,6 +22,7 @@ __all__ = [
     "quarter_end",
     "tonnes_by_material",
     "tonnes_for",
+    "tonnes_by_share",
 ]
 
 WEIGHT_STEP_T = Decimal("0.000001")  # GPAIS: 6 decimal places of a tonne, i.e. 1 g
@@ -68,3 +69,13 @@ def quarter_end(year: int, quarter: int) -> date:
 def add_days(day: date, days: int) -> date:
     """A calendar-day deadline: `days` days after `day` (rules count from the period's end)."""
     return day + timedelta(days=days)
+
+
+def tonnes_by_share(
+    pieces: Decimal | int, line: PackagingLine, shares_percent: dict[str, Decimal]
+) -> dict[str, Decimal]:
+    """A combined packaging line's tonnes split by its composition, which must total 100 %."""
+    if sum(shares_percent.values(), Decimal(0)) != 100:
+        raise ValueError("the composition of combined packaging must total 100 %")
+    total = tonnes_for(pieces, [line])
+    return {material: total * share / 100 for material, share in shares_percent.items()}
