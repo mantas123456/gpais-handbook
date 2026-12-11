@@ -99,3 +99,8 @@ def test_o1_engine_oil() -> None:
 def test_o2_van_without_battery() -> None:
     """O2: 1 640 kg van with a 22 kg battery is 1.618 t in GPAIS."""
     assert (D(1640) - D(22)) / 1000 == D("1.618")
+
+
+def test_w11_paper_target() -> None:
+    """W11: 83 % of 0.0814 t paper packaging must be proven recycled."""
+    assert round(D("0.0814") * D("0.83"), 4) == D("0.0676")

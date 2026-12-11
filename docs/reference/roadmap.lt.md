@@ -10,6 +10,7 @@
 | 0.6 | Baterijų dalis: B1 | **atlikta** |
 | 0.65 | Elektros ir elektroninės įrangos (EEĮ) dalis: E1 | **atlikta** |
 | 0.75 | Papildomi puslapiai: G3 kontrolinis sąrašas, W7 užstatinės pakuotės, O1 alyvos, O2 transporto priemonės | **atlikta** |
+| 0.76 | Pakuotės išsamiau: W8–W11 | **atlikta** |
 | 0.8 | Matomumas: GitHub profilis, CV svetainė, Zenodo DOI ir PDF leidimas | planuojama |
 | 0.9 | Patikrinti likusius tikrintinus faktus | planuojama |
 | 1.0 | GPAIS praktiko išorinė peržiūra | planuojama |

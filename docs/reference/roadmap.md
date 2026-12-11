@@ -10,6 +10,7 @@
 | 0.6 | Batteries track: B1 | **done** |
 | 0.65 | Electrical and electronic equipment (EEĮ) track: E1 | **done** |
 | 0.75 | Extras: G3 checklist, W7 deposit packaging, O1 oils, O2 vehicles | **done** |
+| 0.76 | Packaging in depth: W8–W11 | **done** |
 | 0.8 | Visibility: GitHub profile, CV site, Zenodo DOI and PDF edition | planned |
 | 0.9 | Clear the remaining *to verify* facts | planned |
 | 1.0 | External review by a GPAIS practitioner | planned |

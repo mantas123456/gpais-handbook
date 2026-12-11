@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.76 (December 2026)
+
+- Packaging in depth: W8 primary/secondary/tertiary, W9 own use, export and
+  empty packaging, W10 reusable packaging, W11 targets, proof documents and tax,
+  in both languages.
+
 ## 0.75 (December 2026)
 
 - New pages: G3 first-quarter checklist, W7 deposit packaging, O1 oils,

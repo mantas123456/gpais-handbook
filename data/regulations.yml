@@ -183,6 +183,62 @@
   article: GPAIS producers' and importers' guide, section 2.5
   last_checked: 2026-12-11
 
+# --- Packaging categories, own use, empty, reusable ---
+- id: pkg-categories
+  fact: "Primary (sales, prekinė) packaging forms a sales unit together with the product and reaches the consumer or user; secondary (grouped, grupinė) packaging presents a group of sales units to consumers or users, or is used to restock; tertiary (transport, transportinė) packaging makes it easier to transport and handle goods already in sales or grouped packaging"
+  source: https://www.infolex.lt/ta/55775:str2
+  article: Law No. IX-517, Article 2, points 5, 23 and 25 (consolidated text as published by INFOLEX)
+  last_checked: 2026-12-11
+- id: pkg-own-use
+  fact: "Packaging used for own needs (savoms reikmėms) means unpacking goods that the importer brought into Lithuania, or that the producer packed in Lithuania; GPAIS has separate packaging type codes for it (069 and 079 for combined; 061-079 overall in the 2022 list); at the start of each reporting year the company chooses in GPAIS whether to account own-use packaging together with or separately from packaging passed on to others, and keeps that choice until the year ends"
+  source: https://e-seimas.lrs.lt/rs/legalact/TAD/7f3a3c5075a511ed8a47de53ff967b64/
+  article: Law No. IX-517 Art. 2(19) at https://www.infolex.lt/ta/55775:str2; Packaging Rules (order No. 348) as amended in 2022, point 24.2; type codes in gpais-klasifikatoriai.xsd (CL130) and the GPAIS guide section 3.2
+  last_checked: 2026-12-11
+- id: pkg-own-use-target
+  fact: Producers and importers that use filled packaging for their own needs have a 100 % treatment target for that own-use packaging waste (including passing it on for reuse)
+  source: https://am.lrv.lt/lt/veiklos-sritys-1/atlieku-politika/pakuociu-atliekos/apie-supakuotu-gaminiu-gamintoju-ir-importuotoju-pareigas/
+  article: Ministry of Environment page on producers' duties (footnote to the targets table); a 2023 Government note discusses a 50 % recovery target for own use (https://lrv.lt/media/viesa/saugykla/2023/7/glrQVL4nyhs.pdf), so the current figure needs the consolidated Resolution No. 1168
+  status: to-verify
+  last_checked: 2026-12-11
+- id: pkg-empty
+  fact: A packaging producer (pakuočių gamintojas) makes and/or brings empty packaging into Lithuania and registers as such; empty packaging and filled packaging are accounted for separately; for empty packaging the items-per-package field is always 1 and its category is 'not specified'
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.2; definition in Law No. IX-517 Art. 2(16) at https://www.infolex.lt/ta/55775:str2; registration of empty-packaging producers in the Registration Rules point 5.2
+  last_checked: 2026-12-11
+- id: pkg-export
+  fact: Product units that are exported must also be in the product-unit list, within 5 working days of export, and exports are recorded in the journal under the export activity registered for the company
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, sections 2.1.1.1 and 3.2
+  last_checked: 2026-12-11
+- id: pkg-reusable
+  fact: "For reusable packaging: the method of receipt 'returned' is available for registered reusable packaging; recyclability is not asked, because reusable packaging is judged on collection and reuse; cumulative accounting is not allowed for reusable non-deposit packaging; and the yearly journal of reusable packaging outside the deposit system is filled in within 30 calendar days after the year ends"
+  source: https://savadai.savadai.lt/document.body.php?id=14594
+  article: Packaging Rules (order No. 348) as republished by Savadai; GPAIS producers' and importers' guide sections 3.2, 3.3 and 3.3.5 at https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  last_checked: 2026-12-11
+
+# --- Targets, proof documents, tax ---
+- id: pkg-targets
+  fact: "Recycling targets for packaging waste from 2025 (from 2030 in brackets), as a share of packaging supplied to the Lithuanian market: glass 70 % (75), plastic 65 % (70), PET 65 % (70), combined 30 % (35), ferrous metal 75 % (85), aluminium 55 % (65), paper and cardboard 83 % (85), wood 35 % (37), other 25 % (27)"
+  source: https://aaa.lrv.lt/lt/veiklos-sritys/atliekos/gamintojams-ir-importuotojams/apmokestinamuju-gaminiu-ir-pakuociu-atlieku-naudojimo-ir-ar-perdirbimo-uzduotys/
+  article: Government Resolution No. 1168 of 24 November 2006, edition in force from 15 July 2021, as published by the Environmental Protection Agency
+  values: {paper_2025: 83, plastic_2025: 65}
+  last_checked: 2026-12-11
+- id: pkg-recycling-only-2025
+  fact: From 1 January 2025 the targets can be met only by recycling, not by incineration; the pollution tax relief for recycled quantities is available for every packaging material; and even after meeting the minimum targets for PET, plastic and combined packaging, tax is due on the quantity not recycled
+  source: https://am.lrv.lt/lt/naujienos/nuo-2025-m-sausio-1-d-isigalios-pakuociu-gamintojams-ir-importuotojams-aktualus-mokestiniai-pakeitimai/
+  article: Ministry of Environment notice on the Pollution Tax Law changes in force from 1 January 2025
+  last_checked: 2026-12-11
+- id: pkg-proof-documents
+  fact: Recycling of packaging waste is proven with proof documents (sutvarkymą įrodantys dokumentai) issued under order No. D1-359; organisations pass them to the producers they act for, and the documents are handled in GPAIS (GII accounting, proof documents)
+  source: https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.449166/asr
+  article: Order No. D1-359 of 20 May 2013 (consolidated from 1 January 2026); GPAIS handling as described by the organisation Gamtos ateitis at https://gamtosateitis.lt/wp-content/uploads/2024/11/Gamtos-ateities-seminaras-gamintojams-ir-importuotojams.pdf
+  last_checked: 2026-12-11
+- id: pkg-tax-half-tonne
+  fact: Taxpayers who supply no more than 0.5 t of filled single-use non-deposit packaging to the Lithuanian market in the tax period, and meet the other conditions in the law, are exempt from the pollution tax on single-use packaging waste
+  source: https://www.vmi.lt/evmi/mokestis-uz-aplinkos-tersima1
+  article: Law on Environmental Pollution Tax, as explained by the State Tax Inspectorate
+  last_checked: 2026-12-11
+
 # --- Tax and organisations ---
 - id: pollution-tax-feb-15
   fact: The environmental pollution tax, including the tax on packaging waste, is paid and its declaration submitted to the State Tax Inspectorate after the tax period ends, by 15 February of the following calendar year; the Environmental Protection Department repeats the date each January

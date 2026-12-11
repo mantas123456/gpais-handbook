@@ -28,6 +28,11 @@ last_checked: 2026-12-11
 | Alyvos | Oils | [O1](../other/o1-oils.md) |
 | Transporto priemonės | Vehicles | [O2](../other/o2-vehicles.md) |
 | Užstato sistema | Deposit system | [W7](../workflow/w7-deposit-packaging.md) |
+| Prekinė / grupinė / transportinė pakuotė | Primary (sales) / secondary (grouped) / tertiary (transport) packaging | [W8](../workflow/w8-categories.md) |
+| Savos reikmės | Own use (unpacking goods yourself) | [W9](../workflow/w9-own-use-export-empty.md) |
+| Pakuočių gamintojas | Packaging producer (empty packaging) | [W9](../workflow/w9-own-use-export-empty.md) |
+| Daugkartinė pakuotė | Reusable packaging | [W10](../workflow/w10-reusable.md) |
+| Sutvarkymą įrodantys dokumentai | Proof documents (recycling) | [W11](../workflow/w11-targets-proof-tax.md) |
 | Žurnalas | Journal | [W3](../workflow/w3-journal.md) |
 | Suvestinė | (Quarterly) summary | [W4](../workflow/w4-quarterly-summary.md) |
 | Metinė ataskaita | Annual report | [W5](../workflow/w5-annual-report.md) |

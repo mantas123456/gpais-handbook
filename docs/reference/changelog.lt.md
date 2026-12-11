@@ -1,5 +1,11 @@
 # Pakeitimai
 
+## 0.76 (2026 m. gruodis)
+
+- Pakuotės išsamiau: W8 pirminė/antrinė/tretinė, W9 savos reikmės, eksportas ir
+  tuščios pakuotės, W10 daugkartinės pakuotės, W11 užduotys, įrodantys dokumentai
+  ir mokestis, abiem kalbomis.
+
 ## 0.75 (2026 m. gruodis)
 
 - Nauji puslapiai: G3 pirmojo ketvirčio kontrolinis sąrašas, W7 užstatinės

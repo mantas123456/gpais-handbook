@@ -77,6 +77,10 @@ plugins:
             "W5 Annual report and tax": "W5 Metinė ataskaita ir mokestis"
             "W6 Combined packaging": "W6 Kombinuotos pakuotės"
             "W7 Deposit packaging": "W7 Užstatinės pakuotės"
+            "W8 Primary, secondary or tertiary?": "W8 Pirminė, antrinė ar tretinė?"
+            "W9 Own use, export, empty packaging": "W9 Savos reikmės, eksportas, tuščios pakuotės"
+            "W10 Reusable packaging": "W10 Daugkartinės pakuotės"
+            "W11 Targets, proof and tax": "W11 Užduotys, įrodymai ir mokestis"
             Batteries: Baterijos
             "B1 Batteries: what changed and what to do": "B1 Baterijos: kas pasikeitė ir ką daryti"
             Electrical equipment: Elektros įranga
@@ -143,6 +147,10 @@ nav:
       - "W5 Annual report and tax": workflow/w5-annual-report.md
       - "W6 Combined packaging": workflow/w6-combined-packaging.md
       - "W7 Deposit packaging": workflow/w7-deposit-packaging.md
+      - "W8 Primary, secondary or tertiary?": workflow/w8-categories.md
+      - "W9 Own use, export, empty packaging": workflow/w9-own-use-export-empty.md
+      - "W10 Reusable packaging": workflow/w10-reusable.md
+      - "W11 Targets, proof and tax": workflow/w11-targets-proof-tax.md
   - Batteries:
       - "B1 Batteries: what changed and what to do": batteries/b1-batteries.md
   - Electrical equipment:
