@@ -8,5 +8,5 @@
 | 0.4 | W6 Combined packaging | **done** |
 | 0.5 | Templates: product-unit list worksheet, journal reconciliation workbook | planned |
 | 0.6 | Batteries track: B1 | **done** |
-| 0.65 | Electrical and electronic equipment (EEĮ) track | planned |
+| 0.65 | Electrical and electronic equipment (EEĮ) track: E1 | **done** |
 | 0.7 | PPWR (Regulation (EU) 2025/40) changes, once the restated Lithuanian law is adopted | waiting for the law |

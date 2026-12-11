@@ -1,5 +1,10 @@
 # Pakeitimai
 
+## 0.65 (2026 m. gruodis)
+
+- Nauja dalis Elektros įranga: E1 EEĮ registracija, šešios kategorijos,
+  sąrašas be baterijų, žurnalas ir terminai, su testu patikrintu pavyzdžiu.
+
 ## 0.6 (2026 m. gruodis)
 
 - Nauja dalis Baterijos: B1 kas pasikeitė (ES baterijų reglamentas, apskaita

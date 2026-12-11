@@ -9,6 +9,8 @@ last_checked: 2026-12-11
 |---|---|---|
 | GPAIS (Vieninga gaminių, pakuočių ir atliekų apskaitos informacinė sistema) | Unified product, packaging and waste accounting information system | [F2](../foundations/f2-who-is-who.md) |
 | Gamintojų ir importuotojų sąvadas | Register of Producers and Importers | [W1](../workflow/w1-register.md) |
+| Elektros ir elektroninė įranga (EEĮ) | Electrical and electronic equipment (EEE) | [E1](../eee/e1-eee.md) |
+| Buitinė / nebuitinė įranga | Household / non-household equipment | [E1](../eee/e1-eee.md) |
 | Gamintojas / importuotojas | Producer / importer | [G1](../start-here/g1-do-i-report.md) |
 | Prekinis vienetas | Product (sales) unit | [F1](../foundations/f1-terms.md) |
 | Prekinių vienetų sąrašas | Product-unit list | [W2](../workflow/w2-product-list.md) |

@@ -120,6 +120,40 @@
   status: to-verify
   last_checked: 2026-12-11
 
+# --- Electrical and electronic equipment (EEĮ) ---
+- id: eee-law
+  fact: Producers' and importers' duties for electrical and electronic equipment are set in Articles 34(1) to 34(3) of the Law on Waste Management (numbered 34^1-34^3), with the Rules on the Management of EEE and its waste
+  source: https://aaa.lrv.lt/lt/veiklos-sritys/atliekos/gamintojams-ir-importuotojams/
+  article: Environmental Protection Agency, Producers and importers page
+  last_checked: 2026-12-11
+- id: eee-register
+  fact: "EEE producers and importers register at least one working day before first placing equipment on the Lithuanian market or exporting it, giving for each category whether it is household or non-household equipment, the start date and a planned yearly quantity; the Agency assesses the application; obligations are met individually (for household equipment with a financial guarantee such as a bank guarantee or surety insurance) or collectively through a licensed organisation; changes are reported within 10 working days"
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, sections 2.3.1 and 2.3.1.2
+  last_checked: 2026-12-11
+- id: eee-categories
+  fact: "GPAIS registers EEE in six categories: temperature exchange equipment, screens and monitors (surface over 100 cm2), lamps, large equipment, small equipment, and small IT and telecommunication equipment; the definitions are in the Rules on the Management of EEE"
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 2.3.1
+  last_checked: 2026-12-11
+- id: eee-product-list
+  fact: The EEE product-unit list gives each item a unique code, name, household or non-household, category, weight in tonnes to six decimals without any battery or accumulator inside, a link to its packaging, and supply dates; a new item is added within 5 working days of being supplied; if packaging is linked, the packaging flow must be registered too
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, sections 2.3.2-2.3.4
+  last_checked: 2026-12-11
+- id: eee-journal-deadlines
+  fact: The EEE journal is filled in at least once a quarter; the quarter's product accounting summary is formed and approved within 30 calendar days of the quarter's end (order No. D1-290, point 4.3); the annual EEE report is formed within 30 and submitted within 50 calendar days of year end
+  source: https://www.epa.lt/wp-content/uploads/2022/09/METODIN%C4%96-MED%C5%BDIAGA-1.pdf
+  article: Quarterly summary - order No. D1-290 point 4.3 at https://e-seimas.lrs.lt/rs/legalact/TAD/1344e670a9a511e7a65c90dfe4655c64/ ; journal frequency and annual dates from the EEE producer organisation's 2022 guidance; annual dates to be read in the consolidated D1-290
+  status: to-verify
+  last_checked: 2026-12-11
+- id: eee-weee-2026
+  fact: The amendments the Seimas adopted in July 2026 also transpose changes to the WEEE Directive, setting when producers and importers must start financing waste management for photovoltaic panels and other equipment previously outside it; the release gives no date
+  source: https://www.elektronika.lt/naujienos/ivykiai/101716/priimti-aplinkos-ministerijos-siulyti-pokyciai-del-bateriju-atlieku-reguliavimo
+  article: Ministry of Environment release of 8 July 2026 (as republished)
+  status: to-verify
+  last_checked: 2026-12-11
+
 # --- Tax and organisations ---
 - id: pollution-tax-feb-15
   fact: The environmental pollution tax, including the tax on packaging waste, is paid and its declaration submitted to the State Tax Inspectorate after the tax period ends, by 15 February of the following calendar year; the Environmental Protection Department repeats the date each January

@@ -80,3 +80,10 @@ def test_w6_coffee_pouch() -> None:
     assert split == {"plastic": D("0.084"), "aluminium": D("0.024"), "paper": D("0.012")}
     with pytest.raises(ValueError):
         tonnes_by_share(1, pouch, {"plastic": D(70), "aluminium": D(20)})
+
+
+def test_e1_kettles() -> None:
+    """E1: EEĮ weight excludes the battery; 2 500 kettles of 1.180 kg."""
+    assert (D("1.250") - D("0.070")) / 1000 == D("0.00118")
+    kettle = PackagingLine("kettle", "small equipment", D("0.001180"), 1)
+    assert tonnes_for(2500, [kettle]) == D("2.95")

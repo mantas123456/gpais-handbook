@@ -77,6 +77,8 @@ plugins:
             "W6 Combined packaging": "W6 Kombinuotos pakuotės"
             Batteries: Baterijos
             "B1 Batteries: what changed and what to do": "B1 Baterijos: kas pasikeitė ir ką daryti"
+            Electrical equipment: Elektros įranga
+            "E1 Electrical and electronic equipment (EEĮ)": "E1 Elektros ir elektroninė įranga (EEĮ)"
             Data preparation: Duomenų paruošimas
             "D1 From client files to a journal": "D1 Nuo kliento failų iki žurnalo"
             "D2 Matching sales to packaging": "D2 Pardavimų siejimas su pakuotėmis"
@@ -133,6 +135,8 @@ nav:
       - "W6 Combined packaging": workflow/w6-combined-packaging.md
   - Batteries:
       - "B1 Batteries: what changed and what to do": batteries/b1-batteries.md
+  - Electrical equipment:
+      - "E1 Electrical and electronic equipment (EEĮ)": eee/e1-eee.md
   - Data preparation:
       - "D1 From client files to a journal": data-prep/d1-from-client-files.md
       - "D2 Matching sales to packaging": data-prep/d2-matching-packaging.md

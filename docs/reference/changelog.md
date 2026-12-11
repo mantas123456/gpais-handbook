@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.65 (December 2026)
+
+- New track Electrical equipment: E1 EEĮ registration, six categories, product
+  list without batteries, journal and deadlines, with a tested example.
+
 ## 0.6 (December 2026)
 
 - New track Batteries: B1 what changed (EU Batteries Regulation, records moved

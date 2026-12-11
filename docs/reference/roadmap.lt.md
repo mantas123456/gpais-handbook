@@ -8,5 +8,5 @@
 | 0.4 | W6 Kombinuotos pakuotės | **atlikta** |
 | 0.5 | Šablonai: prekinių vienetų sąrašo darbalapis, žurnalo sutikrinimo darbaknygė | planuojama |
 | 0.6 | Baterijų dalis: B1 | **atlikta** |
-| 0.65 | Elektros ir elektroninės įrangos (EEĮ) dalis | planuojama |
+| 0.65 | Elektros ir elektroninės įrangos (EEĮ) dalis: E1 | **atlikta** |
 | 0.7 | PPWR (Reglamentas (ES) 2025/40) pakeitimai, kai bus priimta nauja Lietuvos įstatymo redakcija | laukiama įstatymo |
