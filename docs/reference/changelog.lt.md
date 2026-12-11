@@ -1,5 +1,11 @@
 # Pakeitimai
 
+## 0.75 (2026 m. gruodis)
+
+- Nauji puslapiai: G3 pirmojo ketvirčio kontrolinis sąrašas, W7 užstatinės
+  pakuotės, O1 alyvos, O2 transporto priemonės, abiem kalbomis, su testais
+  patikrintais pavyzdžiais.
+
 ## 0.7 (2026 m. gruodis)
 
 - Du dvikalbiai Excel šablonai: prekinių vienetų sąrašo darbalapis ir žurnalo

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.75 (December 2026)
+
+- New pages: G3 first-quarter checklist, W7 deposit packaging, O1 oils,
+  O2 vehicles, in both languages, with tested examples.
+
 ## 0.7 (December 2026)
 
 - Two Excel templates, bilingual: product-unit list worksheet and journal

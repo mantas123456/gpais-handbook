@@ -65,6 +65,7 @@ plugins:
             Start here: Pradėkite čia
             "G1 Do I have GPAIS packaging duties?": "G1 Ar turiu pareigų GPAIS?"
             "G2 Calendar": "G2 Terminų kalendorius"
+            "G3 First quarter checklist": "G3 Pirmojo ketvirčio kontrolinis sąrašas"
             Foundations: Pagrindai
             "F1 The words GPAIS uses": "F1 GPAIS sąvokos"
             "F2 Laws, authorities and organisations": "F2 Teisės aktai, institucijos, organizacijos"
@@ -75,10 +76,14 @@ plugins:
             "W4 Quarterly summary": "W4 Ketvirčio suvestinė"
             "W5 Annual report and tax": "W5 Metinė ataskaita ir mokestis"
             "W6 Combined packaging": "W6 Kombinuotos pakuotės"
+            "W7 Deposit packaging": "W7 Užstatinės pakuotės"
             Batteries: Baterijos
             "B1 Batteries: what changed and what to do": "B1 Baterijos: kas pasikeitė ir ką daryti"
             Electrical equipment: Elektros įranga
             "E1 Electrical and electronic equipment (EEĮ)": "E1 Elektros ir elektroninė įranga (EEĮ)"
+            Oils and vehicles: Alyvos ir transporto priemonės
+            "O1 Oils": "O1 Alyvos"
+            "O2 Vehicles": "O2 Transporto priemonės"
             Data preparation: Duomenų paruošimas
             "D1 From client files to a journal": "D1 Nuo kliento failų iki žurnalo"
             "D2 Matching sales to packaging": "D2 Pardavimų siejimas su pakuotėmis"
@@ -105,6 +110,8 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -124,6 +131,7 @@ nav:
   - Start here:
       - "G1 Do I have GPAIS packaging duties?": start-here/g1-do-i-report.md
       - "G2 Calendar": start-here/g2-calendar.md
+      - "G3 First quarter checklist": start-here/g3-first-quarter.md
   - Foundations:
       - "F1 The words GPAIS uses": foundations/f1-terms.md
       - "F2 Laws, authorities and organisations": foundations/f2-who-is-who.md
@@ -134,10 +142,14 @@ nav:
       - "W4 Quarterly summary": workflow/w4-quarterly-summary.md
       - "W5 Annual report and tax": workflow/w5-annual-report.md
       - "W6 Combined packaging": workflow/w6-combined-packaging.md
+      - "W7 Deposit packaging": workflow/w7-deposit-packaging.md
   - Batteries:
       - "B1 Batteries: what changed and what to do": batteries/b1-batteries.md
   - Electrical equipment:
       - "E1 Electrical and electronic equipment (EEĮ)": eee/e1-eee.md
+  - Oils and vehicles:
+      - "O1 Oils": other/o1-oils.md
+      - "O2 Vehicles": other/o2-vehicles.md
   - Data preparation:
       - "D1 From client files to a journal": data-prep/d1-from-client-files.md
       - "D2 Matching sales to packaging": data-prep/d2-matching-packaging.md

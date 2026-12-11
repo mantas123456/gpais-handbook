@@ -87,3 +87,15 @@ def test_e1_kettles() -> None:
     assert (D("1.250") - D("0.070")) / 1000 == D("0.00118")
     kettle = PackagingLine("kettle", "small equipment", D("0.001180"), 1)
     assert tonnes_for(2500, [kettle]) == D("2.95")
+
+
+def test_o1_engine_oil() -> None:
+    """O1: 5 l at 0.87 kg/l is 0.004350 t; 800 canisters carry 3.48 t."""
+    per_canister_t = D(5) * D("0.87") / 1000
+    assert per_canister_t == D("0.00435")
+    assert tonnes_for(800, [PackagingLine("engine oil", "oil", D("0.004350"), 1)]) == D("3.48")
+
+
+def test_o2_van_without_battery() -> None:
+    """O2: 1 640 kg van with a 22 kg battery is 1.618 t in GPAIS."""
+    assert (D(1640) - D(22)) / 1000 == D("1.618")

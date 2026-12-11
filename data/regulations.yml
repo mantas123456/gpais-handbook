@@ -154,6 +154,35 @@
   status: to-verify
   last_checked: 2026-12-11
 
+# --- Deposit packaging ---
+- id: deposit-system
+  fact: Lithuania's deposit system for single-use beverage packaging has run since 1 February 2016 and is administered by VšĮ Užstato sistemos administratorius (USAD), the only administrator; producers and importers that supply beverages in single-use packaging carrying a deposit must take part in it
+  source: https://grazintiverta.lt/data/public/uploads/2023/02/uzstato-uz-vienkartines-pakuotes-sistemos-organizavimo-planas-2023-2025-metams.pdf
+  article: USAD organisation plan 2023-2025; participation duty in Law No. IX-517 (https://e-seimas.lrs.lt/rs/legalact/TAD/42f32d90d3fa11eb9787d6479a2b2829/); sole administrator per the Competition Council (https://kt.gov.lt/uploads/docs/docs/5425_779d145c18beba2cfc2c3231602d893c.pdf)
+  last_checked: 2026-12-11
+- id: deposit-marking
+  fact: Producers and importers mark deposit packaging with a barcode registered in the administrator's register and with the deposit-system mark
+  source: https://www.grazintiverta.lt/data/public/uploads/2022/10/instrukciju-vadovas-nuo-2022-10-01d-naujas.pdf
+  article: USAD instructions manual from 1 October 2022
+  last_checked: 2026-12-11
+- id: deposit-gpais-line
+  fact: In the GPAIS product-unit list a deposit packaging line is picked by name from a list kept by the deposit system administrator, with the number of packages per sales unit; category, type, items per package, weight and recyclability are filled in automatically; single-use deposit packaging is added 5 working days before it is supplied
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 3.2
+  last_checked: 2026-12-11
+
+# --- Oils and vehicles ---
+- id: oils-flow
+  fact: "Oil means mineral, semi-synthetic or synthetic lubricating or industrial oil. Producers make oils in Lithuania; importers bring them in from other states. Six oil types apply from 1 June 2021: engine and gearbox oils, industrial oils, industrial oil (emulsion only), biodegradable (vegetable-based), two-stroke engine oil, and other oils. Registration is at least one working day ahead; obligations are met individually or collectively, except for biodegradable and two-stroke oils, which decompose in use and take no liability mode; the product list gives each item its oil type and weight in tonnes to six decimals, and new items are added within 5 working days; changes are reported within 10 working days"
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 2.4
+  last_checked: 2026-12-11
+- id: vehicles-flow
+  fact: "Vehicle producers make vehicles or import them into a Member State for business; importers bring them from another Member State and make them available in Lithuania for business. GPAIS registers three categories: M1 (passenger vehicles with at least four wheels and up to eight seats besides the driver's), N1 (goods vehicles with at least four wheels and a maximum mass of 3.5 t) and three-wheel vehicles. Registration is at least one working day ahead; individually or collectively; the product list gives each item its category and mass in tonnes, without batteries installed, which are registered as a separate battery flow; changes within 10 working days"
+  source: https://gpais.eu/documents/20143/2609924905/GII+producers+and+importers-EN_2025+02_final.pdf/9e1a2e82-d0ca-0bb7-6f34-1d9c7b52aded
+  article: GPAIS producers' and importers' guide, section 2.5
+  last_checked: 2026-12-11
+
 # --- Tax and organisations ---
 - id: pollution-tax-feb-15
   fact: The environmental pollution tax, including the tax on packaging waste, is paid and its declaration submitted to the State Tax Inspectorate after the tax period ends, by 15 February of the following calendar year; the Environmental Protection Department repeats the date each January
